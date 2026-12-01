@@ -1,0 +1,7 @@
+# Hardware Description
+ro.ext.model=ASUS_X00TD
+ro.ext.processor=Snapdragon 636
+ro.ext.battery=5000
+# Camera specifications for the 3/4 GB variants.
+ro.ext.camera.front=8
+ro.ext.camera.rear=13+5
