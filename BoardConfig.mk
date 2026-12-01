@@ -27,8 +27,5 @@ TARGET_KERNEL_CONFIG := \
     vendor/X00TD.config \
     vendor/extra/ksu.config
 
-# Properties
-TARGET_SYSTEM_PROP += $(DEVICE_PATH)/system.prop
-
 # Inherit the proprietary files
 include vendor/asus/X00TD/BoardConfigVendor.mk
