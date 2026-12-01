@@ -23,3 +23,10 @@ It was announced in April 2018 and released in May 2018.
 ## Device picture
 
 ![Asus Zenfone Max Pro M1](https://i-cdn.phonearena.com/images/articles/320775-image/Asus-ZenFone-Max-Pro-M1.jpg)
+
+## ArrowOS EXT artwork
+
+The Settings overlay uses the following unmodified images:
+
+- `hk_about_device_image.png`: [X00TD device image from LineageOS](https://wiki.lineageos.org/images/devices/X00TD.png).
+- `hk_about_brand_logo.png`: [Official ASUS site icon](https://www.asus.com/new_asus_ico_256x256.png).
