@@ -24,9 +24,8 @@ It was announced in April 2018 and released in May 2018.
 
 ![Asus Zenfone Max Pro M1](https://i-cdn.phonearena.com/images/articles/320775-image/Asus-ZenFone-Max-Pro-M1.jpg)
 
-## ArrowOS EXT artwork
+## LineageOS 20.0 / Linux 4.19
 
-The Settings overlay uses the following unmodified images:
-
-- `hk_about_device_image.png`: [X00TD device image from LineageOS](https://wiki.lineageos.org/images/devices/X00TD.png).
-- `hk_about_brand_logo.png`: [Official ASUS site icon](https://www.asus.com/new_asus_ico_256x256.png).
+Use `lineage_X00TD-userdebug` with the matching `lineage-20.0` branch of
+Kyura-Ground/local_manifests. The manifest supplies the common tree,
+vendor blobs and kernel; no roomservice dependency lookup is required.

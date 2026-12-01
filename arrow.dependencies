@@ -1,8 +1,0 @@
-[
-  {
-    "repository": "Kyura-Ground/android_device_asus_sdm660-common-4.19",
-    "target_path": "device/asus/sdm660-common",
-    "branch": "Arrow",
-    "remote": "github"
-  }
-]

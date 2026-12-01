@@ -9,21 +9,14 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/product_launched_with_o_mr1.mk)
 
-# Bootanimation
-TARGET_BOOT_ANIMATION_RES := 1080
-
-# Maintainer
-DEVICE_MAINTAINER := Kyura
-DEVICE_MAINTAINER_LINK := https://t.me/rexkyura
-
-# Inherit common ArrowOS configuration
-$(call inherit-product, vendor/arrow/config/common.mk)
+# Inherit common LineageOS configuration
+$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
 # Inherit from X00TD device
 $(call inherit-product, $(LOCAL_PATH)/device.mk)
 
 # Device identifier. This must come after all inclusions.
-PRODUCT_NAME := arrow_X00TD
+PRODUCT_NAME := lineage_X00TD
 PRODUCT_DEVICE := X00TD
 PRODUCT_BRAND := asus
 PRODUCT_MODEL := Zenfone Max Pro M1
