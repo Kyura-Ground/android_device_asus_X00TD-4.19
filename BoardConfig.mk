@@ -24,7 +24,8 @@ TARGET_KERNEL_CONFIG := \
     vendor/sdm660-perf_defconfig \
     vendor/common.config \
     vendor/debugfs.config \
-    vendor/X00TD.config
+    vendor/X00TD.config \
+    vendor/extra/ksu.config
 
 # Properties
 TARGET_SYSTEM_PROP += $(DEVICE_PATH)/system.prop
