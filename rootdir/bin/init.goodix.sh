@@ -27,11 +27,19 @@
 # ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 #
 
-fpdb=/data/system/users/0/settings_fingerprint.xml
 gxdb=/mnt/vendor/persist/data/gxfp/0_0
 
-if [ ! -f $fpdb ]; then
-    # group must be root to avoid dac_override
-    chown -hR system.root $gxdb
-    rm -rf $gxdb
-fi
+# Check the legacy and sensor 0 paths even if directory listing is denied.
+cd /data/system/users/0 || exit 0
+for fpdb in settings_fingerprint.xml settings_fingerprint.xml.bak \
+        settings_fingerprint_0.xml settings_fingerprint_0.xml.bak \
+        settings_fingerprint_*.xml settings_fingerprint_*.xml.bak; do
+    if [ -f "$fpdb" ]; then
+        exit 0
+    fi
+done
+
+# No framework database remains after a data wipe.
+# group must be root to avoid dac_override
+chown -hR system.root "$gxdb"
+rm -rf "$gxdb"
