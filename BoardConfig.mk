@@ -23,6 +23,7 @@ TARGET_TAP_TO_WAKE_NODE := "/proc/tpd_gesture"
 
 # Kernel
 TARGET_KERNEL_CONFIG := vendor/asus/X00TD_defconfig
+TARGET_KERNEL_CONFIG += vendor/extra/ksu.config
 #TARGET_KERNEL_CONFIG := vendor/debugfs.config
 
 # Sepolicy
