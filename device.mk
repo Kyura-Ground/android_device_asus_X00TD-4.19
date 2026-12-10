@@ -18,7 +18,8 @@ DEVICE_PACKAGE_OVERLAYS += \
     $(LOCAL_PATH)/overlay
 
 PRODUCT_PACKAGES += \
-    X00TDFrameworksOverlay
+    X00TDFrameworksOverlay \
+    X00TDSystemUIOverlay
 
 # PowerHal
 PRODUCT_COPY_FILES += \

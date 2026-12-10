@@ -17,12 +17,6 @@
     <dimen name="status_bar_height">24dp</dimen>
     <dimen name="status_bar_height_default">24dp</dimen>
 
-    <!-- CRITICAL FIX: Reduce padding for X00TD screen -->
-    <!-- Force icons closer to the edge -->
-    <dimen name="status_bar_padding_start">4dp</dimen>
-    <dimen name="status_bar_padding_end">4dp</dimen>
-    <dimen name="status_bar_padding_top">0dp</dimen>
-
     <!-- Rounded Corners: DISABLED (Square Screen 18:9) -->
     <dimen name="rounded_corner_radius">0dp</dimen>
     <dimen name="rounded_corner_radius_top">0dp</dimen>
