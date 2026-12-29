@@ -28,6 +28,7 @@ TARGET_KERNEL_CONFIG += vendor/extra/ksu.config
 
 # Sepolicy
 BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor
+SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/private
 
 # Inherit the proprietary files
 include vendor/asus/X00TD/BoardConfigVendor.mk

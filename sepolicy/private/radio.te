@@ -1,0 +1,8 @@
+# DPM runs in the phone shared UID and publishes its framework service.
+add_service(radio, vendor_dpmservice)
+get_prop(radio, vendor_persist_dpm_prop)
+
+# Exchange commands and socket descriptors with the system dpmd daemon.
+unix_socket_connect(radio, vendor_dpmd, vendor_dpmd)
+unix_socket_connect(radio, vendor_dpmtcm, vendor_dpmd)
+vendor_dpmd_socket_perm(radio)
