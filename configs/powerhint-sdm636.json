@@ -31,8 +31,8 @@
     {
       "Name": "GPUMaxFreq",
       "Path": "/sys/class/kgsl/kgsl-3d0/max_pwrlevel",
-      "Values": ["0","1","2","3"],
-      "DefaultIndex": 0,
+      "Values": ["3","2","1","0"],
+      "DefaultIndex": 3,
       "ResetOnInit": true
     },
     {
